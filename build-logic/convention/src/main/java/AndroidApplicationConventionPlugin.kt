@@ -1,4 +1,6 @@
 import com.android.build.api.dsl.ApplicationExtension
+import com.selvaganesh7378.convention.ExtensionType
+import com.selvaganesh7378.convention.configureBuildTypes
 import com.selvaganesh7378.convention.configureKotlinAndroid
 import com.selvaganesh7378.convention.libs
 import org.gradle.api.Plugin
@@ -21,8 +23,9 @@ class AndroidApplicationConventionPlugin: Plugin<Project> {
                 }
 
                 configureKotlinAndroid(this)
-            }
+                configureBuildTypes(commonExtension = this, extensionType = ExtensionType.APPLICATION)
 
+            }
         }
     }
 }

@@ -23,7 +23,8 @@ internal fun Project.configureKotlinAndroid(
         compileOptions.isCoreLibraryDesugaringEnabled = true
     }
 
-    configureKotlin()
+//    Modern Android Gradle Plugin automatically syncs Kotlin and Java targets. so below line is not needed
+//    configureKotlin()
 
     dependencies {
         "coreLibraryDesugaring"(libs.findLibrary("desugar.jdk.libs").get())
